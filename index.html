@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevMetrics AI - Painel de Controle</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Menu Lateral -->
+  <aside class="sidebar">
+    <div>
+      <div class="logo">
+        <div class="logo-icon"><i data-lucide="cpu"></i></div>
+        <span>DevMetrics<span class="accent-text">.ai</span></span>
+      </div>
+
+      <nav class="nav-menu">
+        <a href="#" class="nav-item active" onclick="trocarAba(event, 'aba-dashboard')">
+          <i data-lucide="layout-dashboard"></i> Dashboard
+        </a>
+        <a href="#" class="nav-item" onclick="trocarAba(event, 'aba-metricas')">
+          <i data-lucide="bar-chart-2"></i> Métricas
+        </a>
+        <a href="#" class="nav-item" onclick="trocarAba(event, 'aba-configuracoes')">
+          <i data-lucide="settings"></i> Configurações
+        </a>
+      </nav>
+    </div>
+
+    <div class="status-footer">
+      <span>Status da API:</span>
+      <span class="badge badge-success">
+        <span class="pulse-dot"></span> Online
+      </span>
+    </div>
+  </aside>
+
+  <!-- Conteúdo Principal -->
+  <main class="main-content">
+    
+    <!-- ABA 1: DASHBOARD -->
+    <div id="aba-dashboard" class="aba-conteudo active">
+      <header class="header">
+        <div>
+          <h1>Visão Geral do Sistema</h1>
+          <p>Monitoramento de dados em tempo real e relatórios automatizados.</p>
+        </div>
+        <button onclick="atualizarDados()" class="btn-primary">
+          <i data-lucide="refresh-cw" id="btn-icon"></i> Atualizar Dados
+        </button>
+      </header>
+
+      <section class="metrics-grid">
+        <div class="card">
+          <div class="card-header">
+            <span>Requisições/Minuto</span>
+            <div class="card-icon"><i data-lucide="zap"></i></div>
+          </div>
+          <div class="card-value" id="stat-req">1,420</div>
+          <span class="trend trend-up"><i data-lucide="trending-up"></i> +12% comparado a ontem</span>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <span>Tempo Médio de Resposta</span>
+            <div class="card-icon icon-emerald"><i data-lucide="clock"></i></div>
+          </div>
+          <div class="card-value" id="stat-time">245 ms</div>
+          <span class="trend trend-up"><i data-lucide="trending-down"></i> -18ms de otimização</span>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <span>Precisão dos Modelos</span>
+            <div class="card-icon icon-purple"><i data-lucide="check-circle-2"></i></div>
+          </div>
+          <div class="card-value">99.4%</div>
+          <span class="trend trend-neutral">Baseado em 50k logs</span>
+        </div>
+      </section>
+
+      <section class="card table-card">
+        <h2>Últimos Processamentos</h2>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>ID Task</th>
+                <th>Serviço</th>
+                <th>Status</th>
+                <th>Latência</th>
+              </tr>
+            </thead>
+            <tbody id="tabela-logs">
+              <tr>
+                <td class="code-text">#TK-8901</td>
+                <td>Análise Sentimental Textual</td>
+                <td><span class="badge badge-success">Sucesso</span></td>
+                <td class="code-text">180ms</td>
+              </tr>
+              <tr>
+                <td class="code-text">#TK-8900</td>
+                <td>Geração de Embeddings</td>
+                <td><span class="badge badge-success">Sucesso</span></td>
+                <td class="code-text">210ms</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <!-- ABA 2: MÉTRICAS -->
+    <div id="aba-metricas" class="aba-conteudo">
+      <header class="header">
+        <div>
+          <h1>Métricas Detalhadas</h1>
+          <p>Análise de consumo de recursos do servidor e performance.</p>
+        </div>
+      </header>
+      <section class="metrics-grid">
+        <div class="card">
+          <div class="card-header">
+            <span>Uso de CPU</span>
+            <div class="card-icon"><i data-lucide="cpu"></i></div>
+          </div>
+          <div class="card-value">32%</div>
+          <span class="trend trend-neutral">Normal</span>
+        </div>
+        <div class="card">
+          <div class="card-header">
+            <span>Uso de Memória RAM</span>
+            <div class="card-icon icon-purple"><i data-lucide="hard-drive"></i></div>
+          </div>
+          <div class="card-value">1.4 GB / 4 GB</div>
+          <span class="trend trend-neutral">35% de capacidade</span>
+        </div>
+      </section>
+    </div>
+
+    <!-- ABA 3: CONFIGURAÇÕES -->
+    <div id="aba-configuracoes" class="aba-conteudo">
+      <header class="header">
+        <div>
+          <h1>Configurações do Sistema</h1>
+          <p>Gerencie as chaves de API e preferências da aplicação.</p>
+        </div>
+      </header>
+      <section class="card">
+        <h2>Preferências Gerais</h2>
+        <form onsubmit="salvarConfig(event)" class="config-form">
+          <div class="form-group">
+            <label for="api-key">Chave de API (OpenAI / Service):</label>
+            <input type="password" id="api-key" value="sk-proj-xxxxxxxxxxxxxxxx" required>
+          </div>
+          <div class="form-group">
+            <label for="environment">Ambiente:</label>
+            <select id="environment">
+              <option value="production">Produção</option>
+              <option value="staging">Staging / Testes</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-primary">Salvar Alterações</button>
+        </form>
+      </section>
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
