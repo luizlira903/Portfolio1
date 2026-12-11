@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>José Luiz | Desenvolvedor Web</title>
-  <meta name="description" content="Portfólio de José Luiz, desenvolvedor web: dashboards para ERP, sites para pequenos negócios e interfaces em HTML, CSS e JavaScript.">
+  <title>José Luiz | Desenvolvedor Full Stack</title>
+  <meta name="description" content="Portfólio de José Luiz, desenvolvedor Full Stack: dashboards executivos e sistemas internos integrados ao ERP Sankhya com React, JavaScript, SQL e JSP.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -105,6 +105,13 @@
     .timeline-item .where { color: var(--muted); font-size: .95rem; margin-bottom: 6px; }
     .timeline-item ul { padding-left: 18px; color: var(--muted); font-size: .95rem; }
 
+    /* Números */
+    .stats { display: flex; flex-wrap: wrap; gap: 32px; margin-top: 40px; }
+    .stats div { display: flex; flex-direction: column; }
+    .stats strong { font-size: 1.4rem; }
+    .stats span { color: var(--muted); font-size: .9rem; }
+    .note { color: var(--muted); font-size: .88rem; margin-top: 18px; }
+
     /* Contato */
     .contact p { color: var(--muted); margin-bottom: 20px; max-width: 560px; }
 
@@ -127,6 +134,7 @@
         <a href="#sobre" class="hide-mobile">Sobre</a>
         <a href="#projetos">Projetos</a>
         <a href="#experiencia" class="hide-mobile">Experiência</a>
+        <a href="#formacao" class="hide-mobile">Formação</a>
         <a href="#contato">Contato</a>
       </nav>
     </div>
@@ -137,41 +145,52 @@
     <!-- Apresentação -->
     <div class="hero">
       <div class="avatar" aria-hidden="true">JL</div>
-      <h1>Olá, sou José Luiz.<br>Desenvolvedor Web.</h1>
-      <p>Crio dashboards, sistemas internos e sites para empresas usando HTML, CSS e JavaScript.
-         Hoje trabalho com desenvolvimento interno e integração com ERP, e também crio sites para pequenos negócios.</p>
+      <h1>Olá, sou José Luiz.<br>Desenvolvedor Full Stack.</h1>
+      <p>Crio dashboards executivos e sistemas internos integrados ao ERP Sankhya, usando
+         React, JavaScript, SQL e JSP. Transformo dados da empresa em telas claras para a tomada de decisão.</p>
       <div class="buttons">
         <a class="btn btn-primary" href="#projetos">Ver projetos</a>
         <a class="btn" href="#contato">Entrar em contato</a>
+      </div>
+      <div class="stats">
+        <div><strong>13+ anos</strong><span>em Tecnologia da Informação</span></div>
+        <div><strong>4 painéis</strong><span>executivos em produção</span></div>
+        <div><strong>Pós-graduado</strong><span>em Desenvolvimento Full Stack</span></div>
       </div>
     </div>
 
     <!-- Sobre -->
     <section id="sobre" class="about">
       <h2>Sobre mim</h2>
-      <p>Sou formado em <strong>Análise e Desenvolvimento de Sistemas</strong> e trabalho na área de
-         Tecnologia da Informação. Há cerca de um ano atuo com <strong>desenvolvimento interno</strong>,
-         criando dashboards e relatórios dentro do <strong>ERP Sankhya</strong> que ajudam as equipes a
-         acompanhar os números do dia a dia.</p>
-      <p>Fora do trabalho, desenvolvo sites para pequenas empresas pela <strong>J.L.L Tecnologia</strong>,
-         cuidando do projeto do início à publicação, incluindo hospedagem e manutenção.</p>
-      <p>Gosto de transformar processos manuais em ferramentas simples de usar.</p>
+      <p>Trabalho com <strong>Tecnologia da Informação desde 2013</strong>, cuidando da infraestrutura,
+         da rede e dos sistemas de uma empresa do setor de diagnóstico. Hoje meu foco é o
+         <strong>desenvolvimento de soluções internas</strong>: dashboards executivos e sistemas web
+         integrados ao <strong>ERP Sankhya</strong>, usados pela diretoria e pela gestão no dia a dia.</p>
+      <p>Sou tecnólogo em <strong>Análise e Desenvolvimento de Sistemas</strong> e
+         <strong>pós-graduado em Desenvolvimento Full Stack</strong>. Também desenvolvo sites para
+         pequenas empresas pela <strong>J.L.L Tecnologia</strong>, do projeto à publicação.</p>
+      <p>Gosto de tocar projetos de ponta a ponta, com atenção à segurança e às boas práticas,
+         e de modernizar sistemas sem parar a operação.</p>
     </section>
 
     <!-- Habilidades -->
     <section id="habilidades">
       <h2>Habilidades</h2>
       <div class="tags">
-        <span class="tag">HTML5</span>
-        <span class="tag">CSS3</span>
         <span class="tag">JavaScript</span>
-        <span class="tag">Dashboards</span>
+        <span class="tag">React</span>
+        <span class="tag">Node.js</span>
+        <span class="tag">HTML5</span>
+        <span class="tag">CSS3 / SASS</span>
+        <span class="tag">SQL</span>
+        <span class="tag">PostgreSQL</span>
+        <span class="tag">JSP</span>
+        <span class="tag">ApexCharts</span>
         <span class="tag">ERP Sankhya</span>
-        <span class="tag">Layout responsivo</span>
+        <span class="tag">Business Intelligence</span>
         <span class="tag">Acessibilidade web</span>
         <span class="tag">Git e GitHub</span>
-        <span class="tag">Hospedagem de sites</span>
-        <span class="tag">Suporte de TI</span>
+        <span class="tag">Redes e infraestrutura</span>
       </div>
     </section>
 
@@ -181,30 +200,44 @@
       <div class="projects">
 
         <article class="card">
-          <span class="label">Trabalho</span>
-          <h3>Dashboards no ERP Sankhya</h3>
-          <p>Painéis em HTML integrados ao ERP para acompanhar indicadores da empresa, substituindo
-             consultas manuais e planilhas por telas atualizadas e fáceis de ler.</p>
-          <span class="stack">HTML · CSS · JavaScript · Sankhya</span>
+          <span class="label">Sistema interno</span>
+          <h3>Sistema de Patrimônio, Ponto e Aniversariantes</h3>
+          <p>Desenvolvi do zero uma aplicação em React que substituiu um sistema antigo sem parar a
+             operação. Login validado no servidor, dados protegidos e três módulos integrados:
+             controle de patrimônio, controle de ponto e aniversariantes.</p>
+          <span class="stack">React · JavaScript · Autenticação · Back-end</span>
         </article>
 
         <article class="card">
-          <span class="label">Projeto pessoal</span>
-          <h3>DevMetrics AI</h3>
-          <p>Painel de controle com menu lateral, navegação por abas, indicadores e status da API.
-             Interface no estilo de um sistema de métricas real.</p>
-          <span class="stack">HTML · CSS · JavaScript</span>
-          <div class="links">
-            <a href="https://github.com/luizlira903/Portfolio1" target="_blank" rel="noopener">Código</a>
-          </div>
+          <span class="label">Dashboard · ERP Sankhya</span>
+          <h3>Painel Executivo de Resultados</h3>
+          <p>Painel para a diretoria acompanhar vendas, compras e saldos consolidados de matriz e
+             filial, com gráficos interativos e formatação automática de valores.</p>
+          <span class="stack">JSP · SQL · JavaScript · ApexCharts</span>
+        </article>
+
+        <article class="card">
+          <span class="label">Dashboard · ERP Sankhya</span>
+          <h3>Painel de Comissões com análise preditiva</h3>
+          <p>Visão estratégica dos pagamentos de comissão, com gráficos, tabelas matriciais, abas de
+             detalhamento e análise de tendências para prever os próximos períodos.</p>
+          <span class="stack">HTML5 · JavaScript · SQL</span>
+        </article>
+
+        <article class="card">
+          <span class="label">Dashboard · ERP Sankhya</span>
+          <h3>Controle de Estoque e Faturamento</h3>
+          <p>Painéis de monitoramento de saldos, mínimos e máximos de estoque, e de faturamento e
+             controladoria, trocando consultas manuais por telas rápidas e visuais.</p>
+          <span class="stack">HTML5 · JavaScript · SQL · Sankhya</span>
         </article>
 
         <article class="card">
           <span class="label">Freelance</span>
           <h3>Sites para pequenos negócios</h3>
           <p>Sites institucionais para uma confeitaria, uma loja de eletrônicos e uma loja de
-             materiais de construção. Para a loja de eletrônicos, criei um painel em que o cliente
-             edita fotos e descrições dos produtos.</p>
+             materiais de construção, com publicação e hospedagem. Para a loja de eletrônicos, criei
+             um painel em que o cliente edita fotos e descrições dos produtos.</p>
           <span class="stack">HTML · CSS · JavaScript · Hospedagem</span>
           <div class="links">
             <a href="https://jlltecnologia.com" target="_blank" rel="noopener">J.L.L Tecnologia</a>
@@ -212,32 +245,34 @@
         </article>
 
         <article class="card">
-          <span class="label">Estudo</span>
-          <h3>Calmaria Spa: acessibilidade</h3>
-          <p>Landing page ajustada para ficar acessível: estrutura semântica, contraste, textos
-             alternativos e navegação pelo teclado.</p>
-          <span class="stack">HTML · CSS · Acessibilidade</span>
+          <span class="label">Estudos</span>
+          <h3>Projetos de estudo</h3>
+          <p><strong>Calmaria Spa:</strong> landing page com foco em acessibilidade (WCAG).<br>
+             <strong>DevMetrics AI:</strong> painel de métricas com menu lateral e navegação por abas.</p>
+          <span class="stack">HTML · CSS · JavaScript · Acessibilidade</span>
           <div class="links">
-            <a href="https://luizlira903.github.io/css-calmaria-acessibilidade/" target="_blank" rel="noopener">Ver site</a>
-            <a href="https://github.com/luizlira903/css-calmaria-acessibilidade" target="_blank" rel="noopener">Código</a>
+            <a href="https://luizlira903.github.io/css-calmaria-acessibilidade/" target="_blank" rel="noopener">Ver Calmaria</a>
+            <a href="https://github.com/luizlira903" target="_blank" rel="noopener">GitHub</a>
           </div>
         </article>
 
       </div>
+      <p class="note">Os painéis e sistemas internos são de uso exclusivo da empresa, por isso o código e os dados não são públicos.</p>
     </section>
 
     <!-- Experiência -->
     <section id="experiencia">
-      <h2>Experiência e formação</h2>
+      <h2>Experiência</h2>
 
       <div class="timeline-item">
-        <span class="when">2025 – atual</span>
+        <span class="when">2013 – atual</span>
         <div>
-          <h3>Desenvolvedor interno / TI</h3>
-          <p class="where">Empresa do setor de diagnóstico</p>
+          <h3>Tecnologia da Informação · Desenvolvimento de Sistemas e ERP Sankhya</h3>
+          <p class="where">Empresa do setor de diagnóstico · Campo Grande, MS</p>
           <ul>
-            <li>Desenvolvimento de dashboards e relatórios no ERP Sankhya</li>
-            <li>Suporte e manutenção de sistemas e infraestrutura</li>
+            <li>Desenvolvimento de dashboards executivos no ERP Sankhya (HTML5, JavaScript, ApexCharts, JSP e SQL)</li>
+            <li>Criação de sistema interno em React com autenticação no servidor</li>
+            <li>Suporte, infraestrutura e rede da empresa</li>
           </ul>
         </div>
       </div>
@@ -252,12 +287,41 @@
           </ul>
         </div>
       </div>
+    </section>
+
+    <!-- Formação -->
+    <section id="formacao">
+      <h2>Formação</h2>
 
       <div class="timeline-item">
-        <span class="when">Concluído</span>
+        <span class="when">2025</span>
         <div>
-          <h3>Análise e Desenvolvimento de Sistemas</h3>
-          <p class="where">Graduação tecnológica</p>
+          <h3>Pós-graduação em Desenvolvimento Full Stack</h3>
+          <p class="where">Estácio · React, Node.js, APIs e bancos de dados</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <span class="when">2024</span>
+        <div>
+          <h3>Desenvolvimento Web Front-End</h3>
+          <p class="where">Senac MS · HTML, CSS, JavaScript e React</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <span class="when">2016 – 2023</span>
+        <div>
+          <h3>Tecnólogo em Análise e Desenvolvimento de Sistemas</h3>
+          <p class="where">Estácio</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <span class="when">2024 – 2026</span>
+        <div>
+          <h3>Cursos Alura</h3>
+          <p class="where">HTML e CSS, Flexbox e Grid, SASS, acessibilidade, lógica com JavaScript e PostgreSQL</p>
         </div>
       </div>
     </section>
@@ -269,8 +333,7 @@
          fale comigo:</p>
       <div class="buttons">
         <a class="btn btn-primary" href="mailto:joseluizlira20@gmail.com">joseluizlira20@gmail.com</a>
-        <!-- Troque o # abaixo pelo link do seu perfil no LinkedIn -->
-        <a class="btn" href="#" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://www.linkedin.com/in/jos%C3%A9-luiz-lira/" target="_blank" rel="noopener">LinkedIn</a>
         <a class="btn" href="https://github.com/luizlira903" target="_blank" rel="noopener">GitHub</a>
       </div>
     </section>
