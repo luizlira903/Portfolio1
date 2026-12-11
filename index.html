@@ -110,6 +110,7 @@
     .stats div { display: flex; flex-direction: column; }
     .stats strong { font-size: 1.4rem; }
     .stats span { color: var(--muted); font-size: .9rem; }
+    .card.featured { grid-column: 1 / -1; border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; }
     .note { color: var(--muted); font-size: .88rem; margin-top: 18px; }
 
     /* Contato */
@@ -146,15 +147,15 @@
     <div class="hero">
       <div class="avatar" aria-hidden="true">JL</div>
       <h1>Olá, sou José Luiz.<br>Desenvolvedor Full Stack.</h1>
-      <p>Crio dashboards executivos e sistemas internos integrados ao ERP Sankhya, usando
-         React, JavaScript, SQL e JSP. Transformo dados da empresa em telas claras para a tomada de decisão.</p>
+      <p>Crio dashboards executivos, sistemas internos e soluções com inteligência artificial integrados ao
+         ERP Sankhya, usando React, JavaScript, SQL e JSP. Transformo dados da empresa em telas claras para a tomada de decisão.</p>
       <div class="buttons">
         <a class="btn btn-primary" href="#projetos">Ver projetos</a>
         <a class="btn" href="#contato">Entrar em contato</a>
       </div>
       <div class="stats">
         <div><strong>13+ anos</strong><span>em Tecnologia da Informação</span></div>
-        <div><strong>4 painéis</strong><span>executivos em produção</span></div>
+        <div><strong>35+ dashboards</strong><span>e relatórios em produção</span></div>
         <div><strong>Pós-graduado</strong><span>em Desenvolvimento Full Stack</span></div>
       </div>
     </div>
@@ -188,6 +189,10 @@
         <span class="tag">ApexCharts</span>
         <span class="tag">ERP Sankhya</span>
         <span class="tag">Business Intelligence</span>
+        <span class="tag">IA aplicada (Google Gemini)</span>
+        <span class="tag">Desenvolvimento assistido por IA</span>
+        <span class="tag">Chart.js / DataTables</span>
+        <span class="tag">Exportação Excel e PDF</span>
         <span class="tag">Acessibilidade web</span>
         <span class="tag">Git e GitHub</span>
         <span class="tag">Redes e infraestrutura</span>
@@ -199,45 +204,71 @@
       <h2>Projetos</h2>
       <div class="projects">
 
+        <article class="card featured">
+          <span class="label">Inteligência artificial · Destaque</span>
+          <h3>Agente de IA para Compras</h3>
+          <p>Ferramenta que lê os dados de estoque exportados do ERP, recalcula a necessidade de compra
+             com um modelo estatístico de reposição (prazo de entrega, nível de serviço e sazonalidade) e usa
+             o Google Gemini para revisar item por item. Gera relatório executivo com riscos e plano de ação,
+             tem um chat para perguntas sobre os dados e exporta a lista de compras por fornecedor.</p>
+          <span class="stack">JavaScript · Google Gemini · Estatística · Excel/CSV</span>
+        </article>
+
+        <article class="card">
+          <span class="label">Inteligência artificial</span>
+          <h3>Comissões com IA preditiva</h3>
+          <p>Painel executivo de comissões com projeção de tendência e identificação automática de
+             picos e anomalias, além de gráficos, tabelas e abas de detalhamento.</p>
+          <span class="stack">JSP · SQL · Chart.js · DataTables</span>
+        </article>
+
         <article class="card">
           <span class="label">Sistema interno</span>
-          <h3>Sistema de Patrimônio, Ponto e Aniversariantes</h3>
-          <p>Desenvolvi do zero uma aplicação em React que substituiu um sistema antigo sem parar a
-             operação. Login validado no servidor, dados protegidos e três módulos integrados:
-             controle de patrimônio, controle de ponto e aniversariantes.</p>
+          <h3>Patrimônio, Ponto e Aniversariantes</h3>
+          <p>Aplicação em React feita do zero, que substituiu um sistema antigo sem parar a operação.
+             Login validado no servidor e três módulos integrados.</p>
           <span class="stack">React · JavaScript · Autenticação · Back-end</span>
         </article>
 
         <article class="card">
-          <span class="label">Dashboard · ERP Sankhya</span>
-          <h3>Painel Executivo de Resultados</h3>
-          <p>Painel para a diretoria acompanhar vendas, compras e saldos consolidados de matriz e
-             filial, com gráficos interativos e formatação automática de valores.</p>
-          <span class="stack">JSP · SQL · JavaScript · ApexCharts</span>
+          <span class="label">BI · Estoque e Compras</span>
+          <h3>Abastecimento, Giro e Vencimentos</h3>
+          <p>Conjunto de painéis para diretoria e compras: giro de estoque, sugestão de reposição,
+             estoque crítico, compras pendentes com previsão de entrega e análise financeira do risco
+             de vencimento.</p>
+          <span class="stack">JSP · SQL · JavaScript · Excel</span>
         </article>
 
         <article class="card">
-          <span class="label">Dashboard · ERP Sankhya</span>
-          <h3>Painel de Comissões com análise preditiva</h3>
-          <p>Visão estratégica dos pagamentos de comissão, com gráficos, tabelas matriciais, abas de
-             detalhamento e análise de tendências para prever os próximos períodos.</p>
-          <span class="stack">HTML5 · JavaScript · SQL</span>
+          <span class="label">BI · Financeiro</span>
+          <h3>DRE e painéis financeiros</h3>
+          <p>DRE institucional com detalhamento (drill-down), contas a receber, pagamento x
+             recebimento, dashboard financeiro executivo e resumo do fechamento trimestral.</p>
+          <span class="stack">JSP · SQL · Chart.js · ApexCharts</span>
         </article>
 
         <article class="card">
-          <span class="label">Dashboard · ERP Sankhya</span>
-          <h3>Controle de Estoque e Faturamento</h3>
-          <p>Painéis de monitoramento de saldos, mínimos e máximos de estoque, e de faturamento e
-             controladoria, trocando consultas manuais por telas rápidas e visuais.</p>
-          <span class="stack">HTML5 · JavaScript · SQL · Sankhya</span>
+          <span class="label">BI · Comercial</span>
+          <h3>Inteligência comercial</h3>
+          <p>Painel de inteligência comercial, faturamento por cliente e mês, clientes por cidade
+             e mapa de equipamentos instalados, com filtros e geração de PDF.</p>
+          <span class="stack">JSP · SQL · Chart.js · Bootstrap</span>
+        </article>
+
+        <article class="card">
+          <span class="label">Operação e controle</span>
+          <h3>Relatórios operacionais e auditoria</h3>
+          <p>Equipamentos em conserto, transporte de peças para reposição, baixa de vencidos,
+             conferência de pedidos, controle de acesso de usuários e log de auditoria do sistema.</p>
+          <span class="stack">JSP · SQL · JavaScript · Excel</span>
         </article>
 
         <article class="card">
           <span class="label">Freelance</span>
           <h3>Sites para pequenos negócios</h3>
           <p>Sites institucionais para uma confeitaria, uma loja de eletrônicos e uma loja de
-             materiais de construção, com publicação e hospedagem. Para a loja de eletrônicos, criei
-             um painel em que o cliente edita fotos e descrições dos produtos.</p>
+             materiais de construção, com publicação, hospedagem e um painel para o cliente editar
+             os produtos.</p>
           <span class="stack">HTML · CSS · JavaScript · Hospedagem</span>
           <div class="links">
             <a href="https://jlltecnologia.com" target="_blank" rel="noopener">J.L.L Tecnologia</a>
@@ -271,6 +302,8 @@
           <p class="where">Empresa do setor de diagnóstico · Campo Grande, MS</p>
           <ul>
             <li>Desenvolvimento de dashboards executivos no ERP Sankhya (HTML5, JavaScript, ApexCharts, JSP e SQL)</li>
+            <li>Mais de 35 dashboards e relatórios em produção para diretoria, financeiro, compras e comercial</li>
+            <li>Soluções com IA (Google Gemini) para análise de compras e estoque</li>
             <li>Criação de sistema interno em React com autenticação no servidor</li>
             <li>Suporte, infraestrutura e rede da empresa</li>
           </ul>
